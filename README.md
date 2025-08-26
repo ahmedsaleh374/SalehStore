@@ -1,5 +1,6 @@
 # 🛒 Talabat E-Commerce Web API  
-
+[![.NET Core](https://img.shields.io/badge/.NET%20Core-8.0-blueviolet)](https://dotnet.microsoft.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ahmedsaleh%20347-blue?logo=linkedin)](https://www.linkedin.com/in/ahmedsaleh374/)
 ## 📌 Overview  
 This project is a **.NET Web API** built with a clean architecture approach (**Onion Architecture**).  
 It implements core backend features required for an e-commerce platform, including authentication, product management, payments, and caching.  
